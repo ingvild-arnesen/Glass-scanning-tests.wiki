@@ -12,23 +12,42 @@ Featureless object scans is a scanning method developed and distributed by KIRI 
 3DGSFOS is the denomination used on the models processed using Kiri's updated 3DGS model as of  27/10/2026 where FOS is now rolled in. 
 
 # Capture
-## Circumambulated
+### Circumambulated
 Experimenter moved around the object with the camera.
 
-## Turntable
+### Turntable
 The object was placed on a turntable and the camera mounted to a platform.
 
 # Conditions
 ### Backlit 1 Lamp
-### Backlit 2 Lamps
-### High Reflection 1
-### High Reflection 2
+The object was backlit by one lamp on using a turntable.
+
+### Backlit 2 Lamp
+The object was backlit by two lamps. On the turntable the lamps where placed at an obtuse angle from the object. When circumambulated the lights were placed at opposite sides of the object. 
+
+### High Reflection 1 & 2
+Lamps were placed close to the object to archive high reflections. The second attempt was for even more reflections. 
+
 ### Office
+Refers to experimenter's home office which is lit by recessed ceiling lights and a window. 
+
 ### Overhead
+Lamp was placed directly above the object.
+
 ### Painted Edge
+The brake edges of the object were painted with gouache paint.
+
 ### Soft light
+The lights were positioned further away and dimmed. 
+
 ### Tent
+A photography tent with lights positioned on the outside. 
+
 ### UV Dark
+Object was placed under UV light only. 
+
 ### UV Dome
-### UV+Vis1
-### UV+Vis2
+Object placed in an RTI Dome using only the UV light.
+
+### UV+Vis1 & 2
+Object was placed under UV light and dim ceiling lights. The second attempts was with slightly brighter lights. 
