@@ -1,1 +1,0 @@
-The aim of this project is to explore the viability of using 3D technologies, specifically gaussian splatting(3DGS), Featureless Object Scans and photogrammetry, 3D modelling and additive manufacturing, in the gap filling of glass heritage objects.
